@@ -1,0 +1,450 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+} 
+body{
+    background-color: #8A694C;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav{
+    background-color: #322410;
+    display: flex;
+    align-items: center; 
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 2%;
+    justify-content: space-between; 
+    flex-wrap: wrap;
+    border-bottom: 1px solid black;
+}
+#arama-kutusu {
+    position: relative;
+    max-width: 500px;
+    margin: 0 20px;
+    flex-grow: 1; 
+    max-width: 450px; 
+}
+#arama-input {
+    width: 100%;
+    padding: 9px 15px;
+    font-size: 14px;
+    border-radius: 20px; 
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+}
+#arama-sonuclari {
+    display: none; 
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-top: none; 
+    border-radius: 0 0 8px 8px;
+    z-index: 1000; 
+    max-height: 300px; 
+    overflow-y: auto;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.arama-sonuc-item {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.2s;
+}
+
+.arama-sonuc-item.non-link {
+    color: #888;
+    font-style: italic;
+    cursor: default;
+}
+.arama-sonuc-item:hover:not(.non-link) {
+    background-color: #f5f5f5;
+    cursor: pointer;
+}
+.arama-sonuc-item:last-child {
+    border-bottom: none;
+}
+nav #logo{
+    width: 200px;
+    height: 50px;
+    display: flex;
+}
+nav #basliklar{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 30px;
+    transition: background 0.3s;
+}
+nav a:hover,nav a.aktif {
+    background-color: #2B241E;
+    border-radius: 30px;
+    border: 1px solid #1e1a15;
+}
+nav #giris {
+    display: flex;
+    align-items: center;
+}
+
+#sepet-ikon-kutusu {
+    position: relative; 
+    margin-right: 15px; 
+}
+
+#sepet-link img {
+    width: 28px; 
+    height: 28px;
+    filter: invert(1); 
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+#sepet-link:hover img {
+    opacity: 1;
+}
+#sepet-bildirim {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    background-color: #d9534f; 
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1; 
+}
+ #slider{
+            position: relative;
+            overflow: hidden;
+            width: 728px;
+            height: 210px;
+        }
+        .ok {
+            position: absolute; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            z-index: 10; 
+            cursor: pointer;
+            border-radius: 50%; 
+            padding: 8px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s;
+        }
+        .ok:hover {
+            background-color: rgba(0, 0, 0, 0.7); 
+        }
+        .ok img {
+            width: 25px;
+            height: 25px; 
+            display: block;
+        }
+        #solOk {
+            left: 15px; 
+        }
+        #sagOk{
+            right: 15px;
+        }
+.kitap .fiyat-etiketi {
+    font-size: 18px;
+    font-weight: bold;
+    color: #322410;
+    margin-bottom: 12px; 
+}
+nav #giris a{
+    text-decoration: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 30px;
+}
+#slogan{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("arkaplan2.png");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+.anasayfa-bolum {
+    background-color: #D5CDBC; 
+    border-radius: 40px;       
+    padding: 30px;             
+    margin: 40px 50px;
+}
+.anasayfa-bolum h2 {
+    font-size: 28px; 
+    font-weight: bold;
+    color: #322410; 
+    margin-bottom: 25px; 
+    text-align: left; 
+}
+.anasayfa-bolum .kitap-listesi {
+    display: flex;       
+    flex-wrap: wrap;     
+    justify-content: flex-start; 
+    gap: 20px;           
+}
+.resimler {
+    width: 90%;
+    margin: 40px auto;
+    overflow: hidden;
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+  }
+  .resim {
+    flex: 0 0 auto;
+    width: 250px;
+    height: 150px;
+  }
+  .resim img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  #turlergenel h2{
+    font-size: 28px;
+    font-weight: bold;
+    color: #322410; 
+    margin-bottom: 25px; 
+    text-align: left; 
+  }
+  .turler {
+    display: flex;       
+    flex-wrap: wrap;     
+    justify-content: flex-start; 
+    gap: 20px;
+}
+.tur-kategorisi {
+    background-color: #D5CDBC;
+    border-radius: 40px;   
+    padding: 30px;  
+    margin: 40px 50px; 
+}
+.kitap {
+    width: 180px; 
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 10px;
+    text-align: center;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+.kitap .resim {
+    width: 100%;
+    height: 250px; 
+    margin-bottom: 10px;
+}
+
+.kitap .resim img {
+    width: 100%;   
+    height: 100%;     
+    object-fit: cover; 
+    border-radius: 4px;
+}
+.kitap h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+.kitap p {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 15px;
+    flex-grow: 1; 
+}
+.kitap-link-button {
+    padding: 8px 12px;
+    font-size: 14px;
+    text-decoration: none;
+    background-color: #333; 
+    color: #fff;
+    border-radius: 4px;
+}
+.anasayfa-bolum .kitap-link-button.sepet-ekle-btn,
+.tur-kategorisi .kitap-link-button.sepet-ekle-btn {
+    
+    background-color: #333; 
+    border-color: #000;
+}
+.anasayfa-bolum .kitap-link-button.sepet-ekle-btn:hover,
+.tur-kategorisi .kitap-link-button.sepet-ekle-btn:hover {
+    background-color: #000; 
+}
+#yazargenel{
+    display: flex;
+    flex-wrap: wrap;
+    width: 1350px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 50px;
+    justify-content: flex-start;
+}
+#yazargenel .yazar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 370px;
+    height: 150px;
+    padding: 15px;
+    background-color: white;
+    margin: 25px 0 50px 50px;
+}
+#yazargenel .yazar:hover {
+    -ms-transform: scale(1.3);
+    -webkit-transform: scale(1.3); 
+    transform: scale(1.3);
+
+}
+#yazargenel #resim{
+    display: flex;
+    width: 80px;
+    height: 100px;
+   background-color: #D5CDBC;
+}
+#yazargenel b{
+    display: flex;
+    margin-bottom: 60px;
+    font-size: 18px;
+}
+#yazargenel p{
+    margin-right: 10px;
+    font-size: 13px;
+    color: #969696;
+}
+#yazargenel button{
+    background-color: #322410;
+    color: white;
+    border: none;
+    padding: 7px;
+}
+#kitapgenel{
+    display: flex;
+    flex-wrap: wrap;
+    width: 1350px;
+    background-color: #D5CDBC;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 50px;
+    gap: 20px;
+}
+#iletisimkutu{
+    background-color: #322410;
+    width: 500px;
+    margin: 90px auto;
+    padding: 40px;
+    border-radius: 5px;
+}
+#iletisimkutu b{
+    color: white;
+    font-size: 40px;
+}
+#iletisimkutu input{
+    color: white;
+    border-radius: 5px;
+    background-color: #322410;
+    border: 1px solid white;
+    font-size: 15px;
+    padding: 7px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#iletisimkutu #mesaj{
+    padding-right: 210px;
+    padding-bottom: 60px;
+    margin-bottom: 15px;
+}
+#iletisimkutu button{
+    background-color: #8A694C;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+    margin-left: 323px;
+}
+#girispanel{
+    text-align: center;
+    background-color: #D5CDBC;
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius:50px;
+}
+#girispanel b{
+    font-size: 35px;
+}
+#girispanel input{
+    text-align: left;
+    width: 300px;
+    padding:5px ;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 15px;
+    border-radius: 5px;
+    border: none;
+    margin: 10px;
+}
+#girispanel a{
+    text-decoration: none;
+    color: #969696;
+    font-size: 10px;
+}
+#girispanel p{
+    
+    color: #969696;
+}
+#girispanel button{
+    padding-left: 90px;
+    padding-right: 90px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #101010;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+#girispanel #kayit{
+    margin-top: 15px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+footer{
+    margin-top: 200px;
+    padding: 20px;
+    border-top: 1px solid #322410;
+    text-align: center;
+    color: white;
+}

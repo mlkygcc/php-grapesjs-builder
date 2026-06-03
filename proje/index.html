@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satır Arası-Ana Sayfa</title>
+    <link rel="icon" href="open-book.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #slider{
+            position: relative;
+            overflow: hidden;
+            width: 728px;
+            height: 210px;
+        }
+        .ok {
+            position: absolute; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            z-index: 10; 
+            cursor: pointer;
+            border-radius: 50%; 
+            padding: 8px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s;
+        }
+        .ok:hover {
+            background-color: rgba(0, 0, 0, 0.7); 
+        }
+        .ok img {
+            width: 25px;
+            height: 25px; 
+            display: block;
+        }
+        #solOk {
+            left: 15px; 
+        }
+        #sagOk{
+            right: 15px;
+        }
+    </style>
+</head>
+<body>
+     <nav>
+        <img src="logo.png" alt="logo" id="logo">
+         <div id="basliklar">
+            <ul>
+                <li>
+                    <a href="index.html" class="aktif">Ana Sayfa</a>
+                    <a href="turler.html">Türler</a>
+                    <a href="yazarlar.html">Yazarlar</a>
+                    <a href="kitaplar.html">Kitaplar</a>
+                    <a href="iletisim.html">İletişim</a>
+                </li>
+            </ul>
+            </div>
+            <div id="arama-kutusu">
+                <input type="text" id="arama-input" placeholder="Bir kitap veya yazar arayın" autocomplete="off">
+            <div id="arama-sonuclari"></div>
+            </div>
+            <div id="giris">
+                <div id="sepet-ikon-kutusu">
+                    <a href="sepet.html" id="sepet-link">
+                        <img src="sepet2.png" alt="Sepetim"> 
+                    </a>
+                </div>
+                <a href="profil.html">Profil</a>
+            </div>   
+         </nav>
+        
+        <div id="slogan">
+            <div id="slider" onmouseover="dur()" onmouseout="basla()">
+                <div class="slayt"><img src="slayt1.png"></div>
+                <div class="slayt"><img src="slayt2.png"></div>
+                <div class="slayt"><img src="slayt3.png"></div>
+                <a href="javascript:oncekiSlayt()" class="ok" id="solOk">
+                    <img src="solOk.png" alt="Onceki Slayt">
+                </a>
+                <a href="javascript:sonrakiSlayt()" class="ok" id="sagOk">
+                    <img src="sagOk.png" alt="Sonraki Slayt">
+                </a>
+            </div>
+            <script>
+                var slaytlar=document.querySelectorAll(".slayt");
+                var slaytSayisi=slaytlar.length;
+                var slaytNo=0;
+                slaytGoster(0);
+                function slaytGoster(sn){
+                    slaytNo=sn;
+                    if(slaytNo>=slaytSayisi) slaytNo=0;
+                    if(slaytNo<0) slaytNo=slaytSayisi-1;
+                    for(i=0;i<slaytSayisi;i++){
+                        slaytlar[i].style.display="none";
+                    }
+                    slaytlar[slaytNo].style.display="block";
+                }
+                function oncekiSlayt(){
+                    slaytNo--;
+                    slaytGoster(slaytNo);
+                }
+                function sonrakiSlayt(){
+                    slaytNo++;
+                    slaytGoster(slaytNo);
+                }
+                var otomatik;
+                function dur(){
+                    clearInterval(otomatik);
+                }
+                function basla(){
+                    otomatik=setInterval(sonrakiSlayt,3000);
+                }
+                basla();
+            </script>
+        </div>
+        <div class="anasayfa-bolum">
+            <h2>En Yeni Kitaplar</h2>
+            <div class="kitap-listesi">
+                    <div class="kitap"> 
+                        <div class="resim">
+                            <img src="img/kurk.jpeg">
+                        </div>
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p>...</p> 
+                        <div class="fiyat-etiketi">100 TL</div>
+                        <a href="#" class="kitap-link-button sepet-ekle-btn">
+                            Sepete Ekle
+                        </a>
+                    </div>
+                    <div class="kitap"> 
+                        <div class="resim">
+                            <img src="img/kurk.jpeg">
+                        </div>
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p>...</p> 
+                        <div class="fiyat-etiketi">100 TL</div>
+                        <a href="#" class="kitap-link-button sepet-ekle-btn">
+                            Sepete Ekle
+                        </a>
+                    </div>
+                    <div class="kitap"> 
+                        <div class="resim">
+                            <img src="img/kurk.jpeg">
+                        </div>
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p>...</p> 
+                        <div class="fiyat-etiketi">100 TL</div>
+                        <a href="#" class="kitap-link-button sepet-ekle-btn">
+                            Sepete Ekle
+                        </a>
+                    </div>
+                    <div class="kitap"> 
+                        <div class="resim">
+                            <img src="img/kurk.jpeg">
+                        </div>
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p>...</p> 
+                        <div class="fiyat-etiketi">100 TL</div>
+                        <a href="#" class="kitap-link-button sepet-ekle-btn">
+                            Sepete Ekle
+                        </a>
+                    </div>
+                    <div class="kitap"> 
+                        <div class="resim">
+                            <img src="img/kurk.jpeg">
+                        </div>
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p>...</p> 
+                        <div class="fiyat-etiketi">100 TL</div>
+                        <a href="#" class="kitap-link-button sepet-ekle-btn">
+                            Sepete Ekle
+                        </a>
+                    </div>
+                    <div class="kitap"> 
+                        <div class="resim">
+                            <img src="img/kurk.jpeg">
+                        </div>
+                        <h3>Kürk Mantolu Madonna</h3>
+                        <p>...</p> 
+                        <div class="fiyat-etiketi">100 TL</div>
+                        <a href="#" class="kitap-link-button sepet-ekle-btn">
+                            Sepete Ekle
+                        </a>
+                    </div> 
+            </div>
+        </div>
+    <footer>
+        2025 - Tüm Hakları Saklıdır
+    </footer> 
+</body>
+</html>
