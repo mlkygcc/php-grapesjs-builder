@@ -36,8 +36,8 @@ docker-compose up -d --build
 
 ### 2. Sitelere Erişim (Tarayıcı Üzerinden)
 Sistem ayağa kalktıktan sonra aşağıdaki adreslerden projeye ulaşabilirsiniz:
-Ana Sayfa: http://localhost:8080/
-Sayfa Düzenleyici (Builder): http://localhost:8080/builder.php
+* Ana Sayfa: http://localhost:8080/
+* Sayfa Düzenleyici (Builder): http://localhost:8080/builder.php
 
  ÖNEMLİ BİLGİ: Sisteme ilk kez "up" komutu verildiğinde, MySQL veritabanının arka planda tamamen hazır hale gelmesi ve bağlantı kabul etmesi yaklaşık 30 saniye sürebilir. builder.php üzerinden hemen "Kaydet" işlemi yapıldığında "Connection refused" hatası alınırsa, lütfen 30 saniye bekleyip sayfayı yenileyerek tekrar deneyiniz.
 
