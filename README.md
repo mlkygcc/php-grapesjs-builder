@@ -56,3 +56,5 @@ Projeyi durdurmak ve oluşturulan ağları temizlemek için terminalde şu komut
 ```bash
 docker-compose down
 ```
+
+**Geliştirici :** Meleksu YAĞCI
